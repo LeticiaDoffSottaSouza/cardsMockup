@@ -1,0 +1,91 @@
+[
+   {
+        "id":1,
+        "nome":"Camiseta Regata",
+        "descricao":"Camiseta regata masculina",
+        "preco":38.9,
+        "quantidade":10,
+        "img":"https://lojaviego.com.br/cdn/shop/files/RegataMasculinaAcademiaSecagemRapida-Uzi_4_800x.webp?v=1714229445"
+   },
+
+   {
+        "id":2,
+        "nome":"Camiseta Listrada",
+        "descricao":"Camiseta listrada feminina",
+        "preco":70.0,
+        "quantidade":10,
+        "img":""
+   },
+
+   {
+        "id":3,
+        "nome":"Blusa Xadrez",
+        "descricao":"Blusa xadrez feminina",
+        "preco":50.5,
+        "quantidade":7,
+        "img":""
+   },
+
+   {
+        "id":4,
+        "nome":"Calça Jeans",
+        "descricao":"Calça jeans rasgada feminina",
+        "preco":99.9,
+        "quantidade":15,
+        "img":"https://http2.mlstatic.com/D_NQ_NP_2X_691008-MLB94980012525_102025-F-calca-mom-jeans-feminina-rasgada-escura-conscincia-22662.webp"
+   },
+
+   {
+        "id":5,
+        "nome":"Calça Social",
+        "descricao":"Calça social risca de giz",
+        "preco":75.9,
+        "quantidade":10,
+        "img":"https://acdn-us.mitiendanube.com/stores/002/889/295/products/img_2321-4eda02ecabcef8c9c317150990240681-1024-1024.webp"
+   },
+
+   {
+        "id":6,
+        "nome":"Shorts Jeans",
+        "descricao":"Shorts jeans feminino",
+        "preco":60.0,
+        "quantidade":9,
+        "img":"https://stillgerjeans.com.br/wp-content/uploads/2024/10/Short-Jeans-Feminino-Shorts-Cargo-Com-Lycra-Cintura-Alta-Fua-6.png"
+   },
+
+   {
+        "id":7,
+        "nome":"Saia",
+        "descricao":"Saia branca feminina",
+        "preco":80.9,
+        "quantidade":10,
+        "img":""
+   },
+
+   {
+        "id":8,
+        "nome":"Casaco",
+        "descricao":"Casaco cinza masculino",
+        "preco":120.0,
+        "quantidade":5,
+        "img":""
+   },
+
+   {
+        "id":9,
+        "nome":"Vestido",
+        "descricao":"Vestido vermelho feminino",
+        "preco":130.5,
+        "quantidade":10,
+        "img":"https://www.prontaprafesta.com/wp-content/uploads/2022/03/vestido-longo-vermelho-com-fenda-para-madrinha-de-casamento.jpg"
+   },
+
+   {
+        "id":10,
+        "nome":"Bolsa",
+        "descricao":"Bolsa pequena preta",
+        "preco":79.9,
+        "quantidade":10,
+        "img":""
+   }
+]

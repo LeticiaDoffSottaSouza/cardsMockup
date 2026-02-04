@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(225, 199, 248);
+}
+
+header{
+    color: rgb(144, 58, 170);
+}
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.card{
+    width: 100%;
+    max-width: 350px;
+    padding: 10px;
+    border: solid 1px rgb(172, 135, 234);
+    box-shadow: 0 0 5px rgb(185, 82, 219);
+    border-radius: 8px;
+    & img{
+        width: 100%;
+        height: 350px;
+    }
+}
